@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- Homepage -->
+  <url>
+    <loc>https://omdairy.com.np/</loc>
+    <lastmod>2025-10-02</lastmod>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- Products Page -->
+  <url>
+    <loc>https://omdairy.com.np/products</loc>
+    <lastmod>2025-10-02</lastmod>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Individual Products -->
+  <url>
+    <loc>https://omdairy.com.np/products/cow-milk</loc>
+    <lastmod>2025-10-02</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://omdairy.com.np/products/buffalo-milk</loc>
+    <lastmod>2025-10-02</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://omdairy.com.np/products/curd</loc>
+    <lastmod>2025-10-02</lastmod>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://omdairy.com.np/products/ghee</loc>
+    <lastmod>2025-10-02</lastmod>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://omdairy.com.np/products/mohi</loc>
+    <lastmod>2025-10-02</lastmod>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://omdairy.com.np/products/paneer</loc>
+    <lastmod>2025-10-02</lastmod>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- Contact Page -->
+  <url>
+    <loc>https://omdairy.com.np/contact</loc>
+    <lastmod>2025-10-02</lastmod>
+    <priority>0.5</priority>
+  </url>
+
+</urlset>

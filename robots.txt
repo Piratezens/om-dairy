@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://omdairy.netlify.app/sitemap.xml
